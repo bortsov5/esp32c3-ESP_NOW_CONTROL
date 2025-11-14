@@ -18,7 +18,7 @@ typedef struct __attribute__((packed)) {
     int16_t aux1, aux2, aux3, aux4, aux5, aux6, aux7, aux8, aux9, aux10;
 } mavlink_manual_control_t;
 
-// Управляющие переменные (для интеграции с твоим кодом)
+// Управляющие переменные 
 float controlRoll = 0, controlPitch = 0, controlThrottle = 0, controlYaw = 0;
 bool newData = false;
 
